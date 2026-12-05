@@ -36,7 +36,7 @@ Education:
 Lesiure:
 ![Paris 15 healthcare services map](Maps/Map8.png)
 
-4. Calculating the walking distance of Healthcare, Education and Leisure services from the centre of the 1st arrondissement;
+3. Calculating the walking distance of Healthcare, Education and Leisure services from the centre of the 1st arrondissement;
 
 Healthcare:
 ![Paris 1 healthcare services map](Maps/Map11.png)
