@@ -26,6 +26,7 @@ For this project, our analysis only concerns the 15th and 1st arrondissement of 
 We visualize a boundary and calculate the centre of these arrondissements. Then we calculate the walking distance of services such as Healthcare, Education and Leisure from the centre.
 
 2. Calculating the walking distance of Healthcare, Education and Leisure services from the centre of the 15th arrondissement;
+
 Healthcare:
 ![Paris 15 healthcare services map](Maps/Map7.png)
 
@@ -36,6 +37,7 @@ Lesiure:
 ![Paris 15 healthcare services map](Maps/Map8.png)
 
 4. Calculating the walking distance of Healthcare, Education and Leisure services from the centre of the 1st arrondissement;
+
 Healthcare:
 ![Paris 1 healthcare services map](Maps/Map11.png)
 
