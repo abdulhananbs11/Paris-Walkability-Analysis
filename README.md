@@ -8,13 +8,13 @@ For this purpose, we analyse only the largest and the smallest arrondissement of
 Two datasets were used from the official website of open source datasets concerning the city of Paris; [Official Website](https://opendata.paris.fr/pages/home/)
 
 The first dataset contains information about the presence of municipal services in Paris ((parks, pools, libraries, etc.), categorized by type); [Lieux municipaux](https://opendata.paris.fr/explore/assets/lieux-municipaux/)
+
 The second dataset contains information about Paris's arrondissements, including their polygon boundaries; [Arrondissements](https://opendata.paris.fr/explore/assets/arrondissements/)
 
 # Approach
 # Data Cleaning
 
-The Lieux municipaux dataset contained some services in areas surrounding Paris as well, which were not included in our analysis. Similarly some services that are not essential and not
-necessary for living comfortably were removed and not included in our analysis. From the Arrondissements dataset, we used the name of arrondissements to map them on postal codes in Lieux municipaux dataset.
+The Lieux municipaux dataset contained some services in areas surrounding Paris as well, which were not included in our analysis. Similarly some services that are not essential and not necessary for living comfortably were removed and not included in our analysis. From the Arrondissements dataset, we used the name of arrondissements to map them on postal codes in Lieux municipaux dataset.
 
 # Data Analysis
 
